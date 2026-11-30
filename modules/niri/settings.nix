@@ -20,6 +20,8 @@ with pkgs;
     variant = keyboard-variant;
   };
 
+  input.touchpad.natural-scroll = true;
+
   outputs = {
     "HDMI-A-1" = {
       position = {
@@ -209,7 +211,10 @@ with pkgs;
     "Mod+Shift+V".action = toggle-window-floating;
   };
 
-  gestures.hot-corners.enable = false;
+  gestures.hot-corners.top-left = false;
+  gestures.hot-corners.top-right = false;
+  gestures.hot-corners.bottom-left = false;
+  gestures.hot-corners.bottom-right = false;
 
   screenshot-path = "~/Dropbox/Screenshots/Screenshot %Y-%m-%d at %H:%M:%S.png";
   prefer-no-csd = true;
@@ -255,7 +260,7 @@ with pkgs;
     {
       matches = [
         { app-id = "^Bitwarden$"; }
-        { app-id = "^vesktop$"; }
+        { app-id = "^discord$"; }
       ];
       block-out-from = "screen-capture";
     }
@@ -290,7 +295,7 @@ with pkgs;
     {
       matches = [
         {
-          app-id = "^dev.vencord.Vesktop$";
+          app-id = "^com.discordapp.Discord$";
         }
         {
           app-id = "^org.signal.Signal$";

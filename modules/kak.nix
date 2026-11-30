@@ -151,7 +151,7 @@ with lib;
         keyMappings = [
           {
             mode = "normal";
-            key = "\\\'";
+            key = "\\'";
             effect = ":reasymotion-on-letter-to-word<ret>";
             docstring = "easymotion to word starting letter";
           }
