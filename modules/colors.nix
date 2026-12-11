@@ -65,23 +65,23 @@ in
         name = "Lilex Nerd Font";
       };
 
-      sansSerif = {
-        package = pkgs.stdenv.mkDerivation (finalAttrs: {
-          pname = "congrats-calligraphy";
-          version = "2.700";
+      # sansSerif = {
+      #   package = pkgs.stdenv.mkDerivation (finalAttrs: {
+      #     pname = "congrats-calligraphy";
+      #     version = "2.700";
 
-          src = fetchurl {
-            url = "https://st.1001fonts.net/download/font/congrats-calligraphy.regular.ttf";
-            sha256 = "sha256-2AnLFiT93R6YR6RDBHiDr4tbKcH8w5hYLr/IE1JxJIg=";
-          };
+      #     src = fetchurl {
+      #       url = "https://st.1001fonts.net/download/font/congrats-calligraphy.regular.ttf";
+      #       sha256 = "sha256-2AnLFiT93R6YR6RDBHiDr4tbKcH8w5hYLr/IE1JxJIg=";
+      #     };
 
-          nativeBuildInputs = [
-            pkgs.installFonts
-            # pkgs.unzip
-          ];
-        });
-        name = "Congrats Calligraphy Regular";
-      };
+      #     nativeBuildInputs = [
+      #       pkgs.installFonts
+      #       # pkgs.unzip
+      #     ];
+      #   });
+      #   name = "Congrats Calligraphy Regular";
+      # };
     };
     stylix.base16Scheme = config.myhome.colors.base16path;
     stylix.image = config.myhome.colors.background;
