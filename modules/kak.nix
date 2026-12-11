@@ -114,7 +114,7 @@ with lib;
           # no escape
           {
             name = "InsertChar";
-            option = "\.";
+            option = ".";
             commands = ''
                try %{
               	exec -draft hH <a-k>,\.<ret> d
