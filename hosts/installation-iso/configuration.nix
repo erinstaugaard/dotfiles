@@ -23,7 +23,7 @@
         '';
 
         local_install = ''
-          git clone https://github.com/astaugaard/dotfiles.git
+          git clone https://github.com/erinstaugaard/dotfiles.git
           cd dotfiles
           sudo ${pkgs.disko}/bin/disko --mode disko --flake .#$1
 

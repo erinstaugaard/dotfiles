@@ -77,7 +77,7 @@
   mysystem.niri = true;
   mysystem.amd = true;
   mysystem.user = "a";
-  mysystem.userdescription = "astaugaard";
+  mysystem.userdescription = "Erin Staugaard";
   mysystem.wpasupplicant.enable = true;
   mysystem.virt = false;
   mysystem.ssh.enable = true;

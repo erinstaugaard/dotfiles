@@ -281,12 +281,6 @@ with lib;
             docstring = "toggle";
           }
           {
-            mode = "toggle";
-            key = "w";
-            effect = ":toggleOnWhite<ret>";
-            docstring = "whitespace";
-          }
-          {
             mode = "user";
             key = "g";
             effect = ":enter-user-mode goplace<ret>";
@@ -346,18 +340,6 @@ with lib;
 
         face global REasymotionBackground rgb:aaaaaa
         face global REasymotionForeground "rgb:24273a,rgb:c6a0f6+F"
-
-        def toggleOnWhite %{
-            add-highlighter global/ show-whitespaces
-            unmap global toggle w
-            map global toggle w ":toggleOffWhite<ret>"
-        }
-
-        def toggleOffWhite %{
-            remove-highlighter global/show-whitespaces
-            unmap global toggle w
-            map global toggle w ":toggleOnWhite<ret>"
-        }
 
         def startTypstPreview -params 1 %{
             nop %sh{

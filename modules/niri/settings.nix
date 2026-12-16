@@ -46,35 +46,51 @@ with pkgs;
   };
 
   binds = with config.lib.niri.actions; {
-    "Mod+Ctrl+M".action = focus-workspace "main";
+    "Mod+Ctrl+M".action.focus-workspace = "main";
     "Mod+Ctrl+Shift+M".action.move-column-to-workspace = "main";
-    "Mod+Ctrl+Space".action = spawn "niri" "msg" "action" "switch-layout" "next";
+    "Mod+Ctrl+Space".action.spawn = [
+      "niri"
+      "msg"
+      "action"
+      "switch-layout"
+      "next"
+    ];
 
-    "Mod+Ctrl+B".action = focus-workspace "browser";
+    "Mod+Ctrl+B".action.focus-workspace = "browser";
     "Mod+Ctrl+Shift+B".action.move-column-to-workspace = "browser";
 
-    "Mod+Ctrl+C".action = focus-workspace "chat";
+    "Mod+Ctrl+C".action.focus-workspace = "chat";
     "Mod+Ctrl+Shift+C".action.move-column-to-workspace = "chat";
 
-    "Mod+Ctrl+R".action = focus-workspace "recording";
+    "Mod+Ctrl+R".action.focus-workspace = "recording";
     "Mod+Ctrl+Shift+R".action.move-column-to-workspace = "recording";
 
-    "Mod+Ctrl+A".action = focus-workspace "music";
+    "Mod+Ctrl+A".action.focus-workspace = "music";
     "Mod+Ctrl+Shift+A".action.move-column-to-workspace = "music";
 
-    "Mod+Shift+Slash".action = show-hotkey-overlay;
-    "Mod+Shift+Return".action = spawn "kitty";
-    "Mod+P".action = spawn "rofi" "-show" "drun" "-terminal" "kitty";
+    "Mod+Shift+Slash".action.show-hotkey-overlay = [ ];
+    "Mod+Shift+Return".action.spawn = "kitty";
+    "Mod+P".action.spawn = [
+      "rofi"
+      "-show"
+      "drun"
+      "-terminal"
+      "kitty"
+    ];
     "Super+Shift+C".action.screenshot = {
       show-pointer = false;
     };
-    "Super+Shift+O".action = spawn "swaync-client" "-t" "-sw";
-    "Super+O".action = spawn "${quick-launch-command}/bin/launcher";
+    "Super+Shift+O".action.spawn = [
+      "swaync-client"
+      "-t"
+      "-sw"
+    ];
+    "Super+O".action.spawn = "${quick-launch-command}/bin/launcher";
     # spawn "${pkgs.gtk-quick-launch}/bin/quick-launch" "--config" "${./config.json}" "--css"
     #   "${quick-launch-style}";
-    "Super+Shift+L".action = spawn "swaylock"; # "--image" "${config.programs.swaylock.settings.image}";
+    "Super+Shift+L".action.spawn = "swaylock"; # "--image" "${config.programs.swaylock.settings.image}";
 
-    "Mod+R".action = switch-preset-column-width;
+    "Mod+R".action.switch-preset-column-width = [ ];
     "Mod+Shift+R".action = switch-preset-window-height;
     "Mod+F".action = maximize-column;
     "Mod+Shift+F".action = fullscreen-window;

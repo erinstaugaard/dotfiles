@@ -95,7 +95,7 @@
 
       settings = {
         user = {
-          email = "astaugaard@icloud.com";
+          email = "estaugaard@icloud.com";
           name = "Erin Staugaard";
         };
       };

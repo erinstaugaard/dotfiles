@@ -32,22 +32,22 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
     quick-launch = {
-      url = "github:astaugaard/quick-launch/main";
+      url = "github:erinstaugaard/quick-launch/main";
       flake = false;
     };
 
     egui-greeter = {
-      url = "github:astaugaard/egui-greeter/main";
+      url = "github:erinstaugaard/egui-greeter/main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     gtk-confirmation-dialog = {
-      url = "github:astaugaard/gtk-confirmation-dialog/main";
+      url = "github:erinstaugaard/gtk-confirmation-dialog/main";
       flake = false;
     };
 
     display-image = {
-      url = "github:astaugaard/display-image/main";
+      url = "github:erinstaugaard/display-image/main";
       flake = false;
     };
 
@@ -72,7 +72,7 @@
     };
 
     reasymotion = {
-      url = "github:astaugaard/reasymotion/main";
+      url = "github:erinstaugaard/reasymotion/main";
       flake = false;
     };
 
@@ -248,7 +248,7 @@
 
       formatter = forAllSystems (system: inputs.nixpkgs.legacyPackages.${system}.nixfmt);
 
-      homeModules.astaugaard-home =
+      homeModules.erinstaugaard-home =
         { config, ... }:
         {
           imports = [
@@ -260,7 +260,7 @@
           config = { };
         };
 
-      nixosModules.astaugaard-system =
+      nixosModules.erinstaugaard-system =
         { config, ... }:
         {
           imports = [
