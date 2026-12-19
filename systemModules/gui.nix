@@ -56,8 +56,6 @@ with lib;
     };
 
     boot = {
-      initrd.systemd.enable = true;
-
       plymouth = {
         enable = true;
         theme = "rings_2";

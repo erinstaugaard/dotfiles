@@ -29,7 +29,8 @@ with lib;
       # "com.github.unrud.VideoDownloader"
       "com.obsproject.Studio"
       "com.spotify.Client"
-      "dev.vencord.Vesktop"
+      # "dev.vencord.Vesktop"
+      "com.discordapp.Discord"
       # "io.bassi.Amberol"
       # "io.github.wxmaxima_developers.wxMaxima"
       "net.lutris.Lutris"
@@ -37,7 +38,7 @@ with lib;
       "org.gimp.GIMP"
       "org.inkscape.Inkscape"
       "org.libreoffice.LibreOffice"
-      "org.mozilla.Thunderbird"
+      "org.mozilla.thunderbird"
       "org.torproject.torbrowser-launcher"
       "org.prismlauncher.PrismLauncher"
       "in.cinny.Cinny"
@@ -48,6 +49,7 @@ with lib;
       "org.freedesktop.Sdk.Extension.texlive//25.08"
       "us.zoom.Zoom"
       "net.trowell.typesetter"
+      # "org.gnome.Calendar"
     ];
 
     services.flatpak.uninstallUnmanaged = true;

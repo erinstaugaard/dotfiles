@@ -51,6 +51,7 @@ in
       wl-clipboard
       celluloid
       evince
+      # evolution
       eog
 
       (makeDesktopItem rec {
@@ -162,7 +163,7 @@ in
     myhome.waybar.enable = true;
     myhome.swaync.enable = true;
 
-    stylix.targets.swaylock.useWallpaper = false;
+    stylix.targets.swaylock.image.enable = false;
 
     programs.swaylock.enable = true;
     programs.swaylock.package = pkgs.swaylock;

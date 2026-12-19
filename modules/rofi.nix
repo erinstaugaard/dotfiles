@@ -22,7 +22,7 @@ with lib;
     programs.rofi = {
       enable = true;
       package = pkgs.rofi;
-      terminal = "${pkgs.kitty}/bin/kitty";
+      settings.terminal = "${pkgs.kitty}/bin/kitty";
       plugins = [
         pkgs.rofi-calc
         pkgs.rofi-emoji

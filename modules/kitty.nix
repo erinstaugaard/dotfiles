@@ -19,6 +19,7 @@ with lib;
     # home.packages = with pkgs; [ kitty ];
     # xdg.configFile."kitty".source = ./.;
     programs.kitty.enable = true;
+    # programs.kitty.font.package = pkgs.nerd-fonts.fira-code;
     stylix.targets.kitty.enable = true;
   };
 }
